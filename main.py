@@ -399,9 +399,9 @@ def draw():
         cv.circle(512, 512 - t * 60, r, mix(hx("#14264e"), hx("#2a4a86"), t))
 
     # stars in the scene
-    speckles(cv, rng, 512, 420, 280, 210, 70, cream, 200, 3)
+    speckles(cv, rng, 512, 420, 280, 210, 78, cream, 200, 3)
     for sx, sy, sr in ((300, 330, 20), (724, 300, 24), (776, 470, 17),
-                       (262, 520, 15)):
+                       (262, 520, 15), (700, 620, 14)):
         cv.star(sx, sy, sr, amber, 240)
 
     # big crescent moon, upper left (outer arc minus inner arc)
